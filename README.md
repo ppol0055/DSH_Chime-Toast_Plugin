@@ -1,3 +1,5 @@
+[English](./README.md) | [한국어](./README.ko.md)
+
 # DSH Completion Chime & Toast Plugin
 
 Browser-side chime + optional OS toast for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) desktop/web GUI.
